@@ -37,11 +37,15 @@ This document serves as the authoritative record of approved project decisions.
 
 **Status:** APPROVED
 
-**Decision:** Use a private GitHub repository as the shared engineering workspace and source of truth.
+**Decision:** Use a public GitHub repository as the shared engineering workspace and source of truth.
 
 **Repository:** YURI-AI-ENGINEERING
 
-**Reasoning:** Provide a central location for documentation, tasks, proposals, reviews, implementation submissions and decisions.
+**Visibility:** Public
+
+**Reasoning:** Provide a central, accessible location for documentation, tasks, proposals, reviews, implementation submissions and decisions.
+
+**Security Note:** No API keys, passwords, private credentials or sensitive personal information may be committed to this repository.
 
 ### DEC-003: Initial Collaboration Costs
 
